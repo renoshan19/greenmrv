@@ -1,0 +1,92 @@
+{
+  "cement": {
+    "name": "Cement",
+    "coal_factor": 0.09530,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.5100,
+    "bee_target_fy2526": 0.728,
+    "bee_target_fy2627": 0.710,
+    "unit": "tCO2e/tonne clinker"
+  },
+  "aluminium": {
+    "name": "Aluminium",
+    "coal_factor": 0.09530,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 1.800,
+    "bee_target_fy2526": 13.226,
+    "bee_target_fy2627": 12.826,
+    "unit": "tCO2e/tonne aluminium"
+  },
+  "steel": {
+    "name": "Iron and Steel",
+    "coal_factor": 0.09530,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.400,
+    "bee_target_fy2526": 2.10,
+    "bee_target_fy2627": 2.00,
+    "unit": "tCO2e/tonne steel"
+  },
+  "fertiliser": {
+    "name": "Fertiliser",
+    "coal_factor": 0.05610,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.300,
+    "bee_target_fy2526": 2.45,
+    "bee_target_fy2627": 2.38,
+    "unit": "tCO2e/tonne urea"
+  },
+  "textiles": {
+    "name": "Textiles",
+    "coal_factor": 0.09530,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.100,
+    "bee_target_fy2526": 1.92,
+    "bee_target_fy2627": 1.85,
+    "unit": "tCO2e/tonne fibre"
+  },
+  "chloralkali": {
+    "name": "Chlor-Alkali",
+    "coal_factor": 0.09530,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.200,
+    "bee_target_fy2526": 0.945,
+    "bee_target_fy2627": 0.918,
+    "unit": "tCO2e/tonne chlorine"
+  },
+  "pulppaper": {
+    "name": "Pulp and Paper",
+    "coal_factor": 0.09530,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.150,
+    "bee_target_fy2526": 1.82,
+    "bee_target_fy2627": 1.76,
+    "unit": "tCO2e/tonne paper"
+  },
+  "petroleum": {
+    "name": "Petroleum Refinery",
+    "coal_factor": 0.07330,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.002,
+    "bee_target_fy2526": 0.0295,
+    "bee_target_fy2627": 0.0286,
+    "unit": "tCO2e/tonne throughput"
+  },
+  "petrochemicals": {
+    "name": "Petrochemicals",
+    "coal_factor": 0.07520,
+    "diesel_factor": 0.07410,
+    "electricity_factor": 0.00082,
+    "process_factor": 0.500,
+    "bee_target_fy2526": 3.18,
+    "bee_target_fy2627": 3.08,
+    "unit": "tCO2e/tonne product"
+  }
+}
